@@ -92,7 +92,7 @@ SlopRush itself runs on Node 18+. The Context7 MCP server it can set up for your
 </td>
 <td width="50%" valign="top">
 <a href="./assets/portfolio.png"><img src="./assets/portfolio.png" alt="Sarim Ali portfolio homepage: I build software that holds up" width="100%"></a>
-<p><b>Sarim Ali Portfolio</b> — a portfolio for a full-stack developer, built around projects and the stack behind them.</p>
+<p><b>Portfolio</b> — a portfolio for a full-stack developer, built around projects and the stack behind them.</p>
 </td>
 </tr>
 </table>
