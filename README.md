@@ -10,7 +10,7 @@
 
 <br>
 
-### ⚡ Stop shipping AI slop. Start rushing good websites.
+### <img src="./assets/icons/zap.png" alt="" width="24" height="24" style="vertical-align: middle"> Stop shipping AI slop. Start rushing good websites.
 
 **One file. Zero dependencies. Any coding agent.**
 SlopRush scaffolds an agent-driven workflow that makes your AI build sites that actually look designed.
@@ -43,7 +43,7 @@ SlopRush scaffolds an agent-driven workflow that makes your AI build sites that 
 
 <br>
 
-## 🚀 Quick start
+## <img src="./assets/icons/rocket.png" alt="" width="22" height="22" style="vertical-align: middle"> Quick start
 
 > **Requires:** [Node.js](https://nodejs.org) 18 or newer. That's the whole install. No `npm install`, no build step.
 
@@ -53,10 +53,10 @@ cd sloprush
 node sloprush.mjs
 ```
 
-That's it. A wizard walks you through the rest. 🎉
+That's it. A wizard walks you through the rest. <img src="./assets/icons/star.png" alt="" width="16" height="16" style="vertical-align: middle">
 
 <details>
-<summary><b>💡 Heads up on Node versions</b></summary>
+<summary><b><img src="./assets/icons/lightbulb.png" alt="" width="16" height="16" style="vertical-align: middle"> Heads up on Node versions</b></summary>
 
 <br>
 
@@ -66,7 +66,7 @@ SlopRush itself runs on Node 18+. The Context7 MCP server it can set up for your
 
 <br>
 
-## 🧭 How it works
+## <img src="./assets/icons/compass.png" alt="" width="22" height="22" style="vertical-align: middle"> How it works
 
 <div align="center">
   <img src="./assets/workflow.png" alt="SlopRush workflow: clone and run, answer the wizard, it scaffolds, it installs the kit, hand it to your agent" width="100%">
@@ -82,7 +82,7 @@ SlopRush itself runs on Node 18+. The Context7 MCP server it can set up for your
 
 <br>
 
-## 🖼️ Built with SlopRush
+## <img src="./assets/icons/sparkles.png" alt="" width="22" height="22" style="vertical-align: middle"> Built with SlopRush
 
 <table>
 <tr>
@@ -92,14 +92,14 @@ SlopRush itself runs on Node 18+. The Context7 MCP server it can set up for your
 </td>
 <td width="50%" valign="top">
 <a href="./assets/portfolio.png"><img src="./assets/portfolio.png" alt="Sarim Ali portfolio homepage: I build software that holds up" width="100%"></a>
-<p><b>Portfolio</b> — a portfolio for a full-stack developer, built around projects and the stack behind them.</p>
+<p><b>Sarim Ali Portfolio</b> — a portfolio for a full-stack developer, built around projects and the stack behind them.</p>
 </td>
 </tr>
 </table>
 
 <br>
 
-## 🎛️ Usage
+## <img src="./assets/icons/sliders.png" alt="" width="22" height="22" style="vertical-align: middle"> Usage
 
 ```bash
 node sloprush.mjs                     # full wizard
@@ -137,7 +137,7 @@ node sloprush.mjs ./portfolio --yes
 
 <br>
 
-## 📦 What you get
+## <img src="./assets/icons/package.png" alt="" width="22" height="22" style="vertical-align: middle"> What you get
 
 ```text
 my-site/
@@ -159,13 +159,13 @@ my-site/
 
 <br>
 
-## 🧰 What gets installed
+## <img src="./assets/icons/wrench.png" alt="" width="22" height="22" style="vertical-align: middle"> What gets installed
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-#### 🎨 Skills
+#### <img src="./assets/icons/palette.png" alt="" width="18" height="18" style="vertical-align: middle"> Skills
 
 - **Hallmark**: anti-slop design skill
 - **web-design-guidelines**: Vercel's review skill
@@ -174,7 +174,7 @@ my-site/
 </td>
 <td width="33%" valign="top">
 
-#### 🔌 MCP servers
+#### <img src="./assets/icons/plug.png" alt="" width="18" height="18" style="vertical-align: middle"> MCP servers
 
 - **Playwright**: the agent sees and screenshots the real page
 - **Context7**: current framework docs, not stale training data
@@ -182,7 +182,7 @@ my-site/
 </td>
 <td width="33%" valign="top">
 
-#### 🧱 UI kit
+#### <img src="./assets/icons/blocks.png" alt="" width="18" height="18" style="vertical-align: middle"> UI kit
 
 - **shadcn/ui** + **Magic UI**
 - Registry-first through `tools/ui.mjs`
@@ -194,11 +194,11 @@ my-site/
 
 Optional extras: `puppeteer-core` for browser checks, and Playwright Chromium (~150 MB).
 
-> 🛡️ Skills can run scripts. Everything installed is logged to `.workflow/setup.log` so you can skim it.
+> <img src="./assets/icons/shield.png" alt="" width="14" height="14" style="vertical-align: middle"> Skills can run scripts. Everything installed is logged to `.workflow/setup.log` so you can skim it.
 
 <br>
 
-## 🤖 Supported agents
+## <img src="./assets/icons/bot.png" alt="" width="22" height="22" style="vertical-align: middle"> Supported agents
 
 SlopRush auto-detects what you have installed and writes the right rules file and MCP config for each.
 
@@ -215,7 +215,7 @@ SlopRush auto-detects what you have installed and writes the right rules file an
 
 <br>
 
-## ♻️ Resume anytime
+## <img src="./assets/icons/refresh.png" alt="" width="22" height="22" style="vertical-align: middle"> Resume anytime
 
 Every finished step is saved. Hit `Ctrl+C` whenever you like, then run SlopRush on the same folder again and it offers to reuse your saved answers. Command-line flags always win over restored answers.
 
@@ -227,7 +227,7 @@ node tools/ui.mjs add <name> # install a component
 
 <br>
 
-## ❓ FAQ
+## <img src="./assets/icons/help.png" alt="" width="22" height="22" style="vertical-align: middle"> FAQ
 
 <details>
 <summary><b>Do I need to run <code>npm install</code>?</b></summary>
@@ -277,7 +277,7 @@ Yes: `node sloprush.mjs --dry-run` shows what would happen and writes nothing.
 
 **Built to make AI-made websites look human-made.**
 
-<sub>Found it useful? Leave a ⭐ and rush some slop out of the internet.</sub>
+<sub>Found it useful? Leave a <img src="./assets/icons/star.png" alt="" width="16" height="16" style="vertical-align: middle"> and rush some slop out of the internet.</sub>
 
 <br>
 
