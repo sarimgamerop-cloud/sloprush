@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME/sloprush">
+<a href="https://github.com/sarimgamerop-cloud/sloprush">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-on-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="./assets/logo-on-light.png">
