@@ -82,6 +82,23 @@ SlopRush itself runs on Node 18+. The Context7 MCP server it can set up for your
 
 <br>
 
+## 🖼️ Built with SlopRush
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="./assets/shoptrack.png"><img src="./assets/shoptrack.png" alt="ShopTrack homepage: Know what your shop did today, with a searchable day book and daily takings" width="100%"></a>
+<p><b>ShopTrack</b> — a searchable day book for shop takings, stock counts and supplier orders.</p>
+</td>
+<td width="50%" valign="top">
+<a href="./assets/portfolio.png"><img src="./assets/portfolio.png" alt="Sarim Ali portfolio homepage: I build software that holds up" width="100%"></a>
+<p><b>Sarim Ali Portfolio</b> — a portfolio for a full-stack developer, built around projects and the stack behind them.</p>
+</td>
+</tr>
+</table>
+
+<br>
+
 ## 🎛️ Usage
 
 ```bash
