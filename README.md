@@ -48,7 +48,7 @@ SlopRush scaffolds an agent-driven workflow that makes your AI build sites that 
 > **Requires:** [Node.js](https://nodejs.org) 18 or newer. That's the whole install. No `npm install`, no build step.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/sloprush.git
+git clone https://github.com/sarimgamerop-cloud/sloprush.git
 cd sloprush
 node sloprush.mjs
 ```
